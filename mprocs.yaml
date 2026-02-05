@@ -1,0 +1,14 @@
+procs:
+  auth-web:
+    cmd: ["cargo", "run", "--", "run"]
+    autostart: false
+  tailwind:
+    shell: "./tailwindcss -i ./style/app.css -o ./assets/style.css --watch"
+    autostart: false
+  pg:
+    shell: "docker compose up"
+    autostart: false
+
+  "pg:migrate":
+    shell: "sqlx db reset -y --database-url 'postgres://gcare:12345678@127.0.0.1:5432/gcare2'"
+    autostart: false

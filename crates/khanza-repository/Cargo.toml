@@ -1,0 +1,17 @@
+[package]
+name = "gcare-khanza"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+sqlx = { workspace = true, features = ["mysql"] }
+
+tokio.workspace = true
+async-trait.workspace = true
+chrono.workspace = true
+serde.workspace = true
+
+lazy_static = { version = "1.4.0" }
+regex = { version = "1.10.4" }
